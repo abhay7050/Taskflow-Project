@@ -1,0 +1,13 @@
+# Angular
+taskflow-frontend/node_modules
+taskflow-frontend/dist
+
+# Spring Boot
+taskflow/target
+
+# IntelliJ
+.idea
+*.iml
+
+# Logs
+*.log
